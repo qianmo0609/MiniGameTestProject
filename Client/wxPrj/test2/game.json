@@ -1,0 +1,20 @@
+{
+  "deviceOrientation": "portrait",
+  "showStatusBar": false,
+  "networkTimeout": {
+    "request": 5000,
+    "connectSocket": 5000
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "需要获取位置信息以提供定位服务"
+    },
+    "scope.subscribeMessage": {
+      "desc": "需要订阅消息以接收游戏通知"
+    }
+  },
+  "window": {
+    "width": 750, 
+    "height": 1200
+  }
+}
